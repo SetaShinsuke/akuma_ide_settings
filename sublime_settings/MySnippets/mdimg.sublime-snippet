@@ -1,10 +1,14 @@
 <snippet>
 	<content><![CDATA[
-<div align='center'><img src='${1:src}'></img></div>
-<center>${2:desc}</center>
+<div align='center'>
+	<img src='${1:src}' style='display: block; width: 100%'></img>
+	<center>${2:desc}</center>
+</div>
 <br/>
 
 ]]></content>
+	<!-- src='/Y:/xxx/xxx.jpg' -->
+	<!-- 网页内会自动补全为 file:///Y:/xxx/xxx.jpg 的完整路径 -->
 	<!-- Optional: Set a tabTrigger to define how to trigger the snippet -->
 	<tabTrigger>mdimg</tabTrigger>
 	<!-- Optional: Set a scope to limit where the snippet will trigger -->
